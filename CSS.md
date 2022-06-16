@@ -9,5 +9,6 @@ CSS 用於定義網頁樣式，包括針對不同設備和屏幕尺寸的設計�
 # 學習管道
 https://www.w3schools.com/css/css_intro.asp<br/>
 https://www.youtube.com/watch?v=Ml78vnNTBLw&ab_channel=GrandmaCan-%E6%88%91%E9%98%BF%E5%AC%A4%E9%83%BD%E6%9C%83
+https://gitlab.com/ccc110/wp<br/>
 # 參考資料
 https://www.w3schools.com/css/css_intro.asp
